@@ -1,0 +1,14 @@
+vectorbt
+TA-Lib
+pandas
+numpy
+scipy
+matplotlib
+jupyterlab
+yfinance
+notebook
+jupytext
+pytest
+seaborn
+tensorflow
+statsmodels
